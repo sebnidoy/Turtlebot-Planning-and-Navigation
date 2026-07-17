@@ -1,0 +1,16 @@
+# Markdown files (excluding README)
+*.md
+!README.md
+
+# PDFs
+*.pdf
+
+# virtual env
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
